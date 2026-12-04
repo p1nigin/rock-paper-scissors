@@ -119,6 +119,7 @@ GameState як компонент зберігання стану гри.
 
 Залежності GameController передаватимуться через конструктор (Dependency Injection).
 Під час створення GameController йому передаватимуться:
+
 1.Об'єкт HumanPlayer через інтерфейс Player.
 
 2.Об'єкт ComputerPlayer через інтерфейс Player.
